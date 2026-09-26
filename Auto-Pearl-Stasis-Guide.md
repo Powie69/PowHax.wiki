@@ -1,16 +1,13 @@
-AutoPearlStasis automatically pulls your loaded ender pearl out of a stasis chamber when a chosen condition is met, such as low health or a keybind press. This lets you "insurance pearl" so you die on command instead of losing your inventory to a real death.
+AutoPearlStasis automatically pulls your loaded ender pearl out of a stasis chamber when a chosen condition is met, such as low health or a keybind press.
  
-This module needs two Minecraft accounts running at the same time on the same computer. Main is the account you normally play on. Puller is a second account that stays at the stasis chamber and physically pulls the pearl when told to.
- 
-Main and Puller must be launched on the same PC, since Puller always connects over `localhost`. Use a multi-instance launcher (Prism, MultiMC) to run both clients at once.
- 
----
+This module needs 2 Minecraft accounts running at the same time on the same computer. Main is the account you normally play on. Puller is a second account that stays at the stasis chamber and physically pulls the pearl when told to.
  
 ## 1. Build the stasis chamber
  
 1. Build a standard ender pearl stasis chamber, a bubble column that catches a thrown pearl and holds it in place.
 2. Place any trapdoor on top of the bubble column, directly above where the pearl will sit. This is the trapdoor the Puller account will interact with
 3. Have your Main account stand near the chamber and throw an ender pearl in, so it lands and floats at the trapdoor position.
+
 ## 2. Key settings
  
 | Setting | Description |
@@ -32,15 +29,17 @@ Once connected, make sure the puller account stays within reach of the trapdoor
  
 ## 5. Confirming everything works
  
-Open the module's settings screen on either account. It shows a live status table with the other account's username, the other account's connection address, and whether a pearl is currently detected as loaded.
+Open the module's settings screen on either account. It shows a live status section with the other account's username, the other account's connection address, and whether a pearl is currently detected as loaded.
  
-There's also a Test Connection button that pings the other side without triggering a real pull. Use it before you rely on the setup for anything important.
+There's also a Test Connection button that pings the other side without triggering a real pull.
  
 ## Troubleshooting
  
-- Puller keeps retrying and never connects. Main must be activated before Puller, and both must use the identical `port` value. Also confirm both clients are on the same machine.
-- "Puller not found" error on pull. The socket dropped. Check Puller is still active and the table shows a connection.
+- Puller keeps retrying and never connects: both must use the identical `port` value. Also confirm both clients are on the same machine.
+- "Puller not found" error on pull: The connection failed. Check if Puller is still active and the section shows a connection.
 - "Pearl not loaded" error on pull. The pearl hasn't been detected sitting on the trapdoor position yet, or it landed in the wrong spot. Re-throw it so it settles directly above the trapdoor.
-- "selected position is not a trapdoor", "is out of reach", or "trapdoor is closed" (shown to Puller). Double check the trapdoor position points at an actual trapdoor block, that it's within reach distance, and that it's open when the pull happens.
-- "Puller is connected but they're not on the same server." Main detected Puller is on a different world or server. The pearl mechanics only work within the same world.
- 
+- "selected position is not a trapdoor", "is out of reach", or "trapdoor is closed". Double check the trapdoor position points at an actual trapdoor block, also if it's within reach distance, and that it's open.
+- "Puller is connected but they're not on the same server." Main detected Puller is on a different world or server. The pearl mechanics only work within the server. However, If either if the accounts is using a different ip but still in the same server then it should still work
+
+if you have any other issues/unexpected behavior please report them to the [issue tracker](https://github.com/Powie69/PowHax/issues). include game logs (use [mclo.gs](https://mclo.gs/)) from both the Main and Puller accounts in the report
+
