@@ -4,11 +4,13 @@ This module needs 2 Minecraft accounts running at the same time on the same comp
  
 ## 1. Build the stasis chamber
 
-<img width="325" height="406" alt="stable-ender-pearl-stasis-chamber-for-1-21-9-v0-odw43dt4snsf1" src="https://github.com/user-attachments/assets/cd94c922-118b-4722-9a5b-25c270844538" />
+<img width="325" height="406" alt="stable-ender-pearl-stasis-chamber-for-1-21-9-v0-odw43dt4snsf1" src="https://github.com/user-attachments/assets/cd94c922-118b-4722-9a5b-25c270844538" align="right" />
  
 1. Build a standard ender pearl stasis chamber, a bubble column that catches a thrown pearl and holds it in place.
 2. Place any trapdoor on top of the bubble column, directly above where the pearl will sit. This is the trapdoor the Puller account will interact with
 3. Have your Main account stand near the chamber and throw an ender pearl in, so it lands and floats at the trapdoor position.
+
+<br clear="both">
 
 ## 2. Key settings
  
