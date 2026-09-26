@@ -3,6 +3,8 @@ AutoPearlStasis automatically pulls your loaded ender pearl out of a stasis cham
 This module needs 2 Minecraft accounts running at the same time on the same computer. Main is the account you normally play on. Puller is a second account that stays at the stasis chamber and physically pulls the pearl when told to.
  
 ## 1. Build the stasis chamber
+
+<img width="325" height="406" alt="stable-ender-pearl-stasis-chamber-for-1-21-9-v0-odw43dt4snsf1" src="https://github.com/user-attachments/assets/cd94c922-118b-4722-9a5b-25c270844538" />
  
 1. Build a standard ender pearl stasis chamber, a bubble column that catches a thrown pearl and holds it in place.
 2. Place any trapdoor on top of the bubble column, directly above where the pearl will sit. This is the trapdoor the Puller account will interact with
