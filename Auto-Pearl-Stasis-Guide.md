@@ -43,7 +43,7 @@ There's also a Test Connection button that pings the other side without triggeri
 - "Puller not found" error on pull: The connection failed. Check if Puller is still active and the section shows a connection.
 - "Pearl not loaded" error on pull. The pearl hasn't been detected sitting on the trapdoor position yet, or it landed in the wrong spot. Re-throw it so it settles directly above the trapdoor.
 - "selected position is not a trapdoor", "is out of reach", or "trapdoor is closed". Double check the trapdoor position points at an actual trapdoor block, also if it's within reach distance, and that it's open.
-- "Puller is connected but they're not on the same server." Main detected Puller is on a different world or server. The pearl mechanics only work within the server. However, If either the accounts is using a different ip but still in the same server then it should still work normally
+- "Puller is connected but they're not on the same server." Main detected Puller is on a different world or server. The pearl mechanics only work within the server. However, If either accounts is using a different ip but still on the same server, then it should still work normally
 
-if you have any other issues/unexpected behavior please report them to the [issue tracker](https://github.com/Powie69/PowHax/issues). include game logs (use [mclo.gs](https://mclo.gs/)) from both the Main and Puller accounts in the report
+if you have any other issues/unexpected behavior, please report them to the [issue tracker](https://github.com/Powie69/PowHax/issues). Include game logs (use [mclo.gs](https://mclo.gs/)) from both the Main and Puller accounts in the report
 
