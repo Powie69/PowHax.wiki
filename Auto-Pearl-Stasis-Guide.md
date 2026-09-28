@@ -7,7 +7,7 @@ This module needs 2 Minecraft accounts running at the same time on the same comp
 <img width="98" height="271" alt="Example setup of Ender Pearl stasis chamber" src="https://github.com/user-attachments/assets/26405afe-7b38-4c92-aa9a-e7af15e1d233" align="right"/>
 
 1. Build a standard ender pearl stasis chamber, a bubble column that catches a thrown pearl and holds it in place.
-2. Place any trapdoor on top of the bubble column, directly above where the pearl will sit. This is the trapdoor the Puller account will interact with
+2. Place any trapdoor on top of the bubble column, directly above where the pearl will sit. This is the trapdoor the Puller account will interact with.
 3. Have your Main account stand near the chamber and throw an ender pearl in, so it lands and floats at the trapdoor position.
 
 <br clear="both">
@@ -29,7 +29,7 @@ On your second account, at the chamber, set `mode` to `Puller`, then set the tra
  
 Activate the module. It attempts to connect to Main on `localhost` at the configured port. "Connected to main." means the connection succeeded. "Connection failed: ..." followed by automatic retries every few seconds means Main isn't listening yet (check it's activated) or the ports don't match.
  
-Once connected, make sure the puller account stays within reach of the trapdoor
+Once connected, make sure the puller account stays within reach of the trapdoor.
  
 ## 5. Confirming everything works
  
@@ -41,9 +41,9 @@ There's also a Test Connection button that pings the other side without triggeri
  
 - Puller keeps retrying and never connects: both must use the identical `port` value. Also confirm both accounts are on the same machine.
 - "Puller not found" error on pull: The connection failed. Check if Puller is still active and the section shows a connection.
-- "Pearl not loaded" error on pull. The pearl hasn't been detected sitting on the trapdoor position yet, or it landed in the wrong spot. Re-throw it so it settles directly above the trapdoor.
+- "Pearl not loaded" error on pull: The pearl hasn't been detected sitting on the trapdoor position yet, or it landed in the wrong spot. Re-throw it so it settles directly above the trapdoor.
 - "selected position is not a trapdoor", "is out of reach", or "trapdoor is closed". Double check the trapdoor position points at an actual trapdoor block, also if it's within reach distance, and that it's open.
-- "Puller is connected but they're not on the same server." Main detected Puller is on a different world or server. The pearl mechanics only work within the server. However, If either accounts are using a different ip but still on the same server, then it should still work normally
+- "Puller is connected but they're not on the same server." Main detected Puller is on a different world or server. The pearl mechanics only work within the server. However, if either accounts are using a different IP but still on the same server, then it should still work normally.
 
-if you have any other issues/unexpected behavior, please report them to the [issue tracker](https://github.com/Powie69/PowHax/issues). Include game logs (use [mclo.gs](https://mclo.gs/)) from both the Main and Puller accounts in the report
+if you have any other issues/unexpected behavior, please report them to the [issue tracker](https://github.com/Powie69/PowHax/issues). Include game logs (use [mclo.gs](https://mclo.gs/)) from both the Main and Puller accounts in the report.
 
